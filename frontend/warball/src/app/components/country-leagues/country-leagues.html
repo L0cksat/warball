@@ -1,1 +1,17 @@
-<p>country-leagues works!</p>
+<div class="wb-page">
+    <h2 class="wb-title">{{ country }} Leagues</h2>
+    <p class="wb-kicker">Here are all of the leagues for {{ country }}.</p>
+
+    <div class="wb-list">
+        <h2 class="wb-title">Domestic Leagues</h2>
+        @for (league of (leagues$ | async) ?? []; track league.id) {
+            <a class="wb-row" [routerLink]="['/leagues', league.id]">
+                <span class="wb-team-line">
+                <span class="wb-team-line__name">{{ league.leagueName }} - Division {{ league.division }}</span>
+                </span>
+            </a>
+        } @empty {
+            <p class="wb-empty">No leagues yet.</p>
+        }
+    </div>
+</div>

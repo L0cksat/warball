@@ -39,4 +39,7 @@ public class Team {
 	@Column(name = "AWAY_SECONDARY_HEX")
 	private String awaySecondaryHex;
 
+	@Column(name = "LEAGUE_ID")
+	private Integer leagueId;
+
 }

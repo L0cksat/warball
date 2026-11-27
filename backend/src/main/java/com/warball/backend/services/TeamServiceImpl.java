@@ -33,6 +33,7 @@ public class TeamServiceImpl implements TeamService{
                     existing.setHomeSecondaryHex(team.getHomeSecondaryHex());
                     existing.setAwayPrimaryHex(team.getAwayPrimaryHex());
                     existing.setAwaySecondaryHex(team.getAwaySecondaryHex());
+                    existing.setLeagueId(team.getLeagueId());
                     return teamRepo.save(existing);
                 });
     }

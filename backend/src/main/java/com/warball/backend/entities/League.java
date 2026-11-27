@@ -24,6 +24,9 @@ public class League {
     @Column (name = "LEAGUE_COUNTRY")
     private String leagueCountry;
 
+    @Column (name = "DIVISION")
+    private Integer division;
+
     @Column (name = "PROMOTE_TO")
     private Integer promoteTo;
 

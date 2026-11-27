@@ -30,6 +30,7 @@ public class LeagueServiceImpl implements LeagueService{
             existing.setLeagueCountry(league.getLeagueCountry());
             existing.setPromoteTo(league.getPromoteTo());
             existing.setRelegateTo(league.getRelegateTo());
+            existing.setDivision(league.getDivision());
             return leagueRepo.save(existing);
         });
     }

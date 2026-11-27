@@ -7,4 +7,5 @@ export interface Team {
   homeSecondaryHex: string | null;
   awayPrimaryHex: string | null;
   awaySecondaryHex: string | null;
+  leagueId: number | null;
 }

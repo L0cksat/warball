@@ -5,4 +5,5 @@ export interface League {
   leagueCountry: string;
   promoteTo: number | null;
   relegateTo: number | null;
+  division: number | null;
 }

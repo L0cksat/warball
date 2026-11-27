@@ -13,6 +13,7 @@ import { League } from '../../models/league/league';
 })
 export class CountryLeaguesComponent {
   leagues$!: Observable<League[]>
+  country: string | null = null
 
   private leagueService = inject(LeagueService)
   private route = inject(ActivatedRoute)
@@ -21,6 +22,7 @@ export class CountryLeaguesComponent {
     const countryParam = this.route.snapshot.paramMap.get('country');
     if(countryParam) {
       this.leagues$ = this.leagueService.getLeaguesByCountry(countryParam)
+      this.country = countryParam
     }
   }
 }
